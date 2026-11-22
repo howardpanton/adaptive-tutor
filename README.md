@@ -99,20 +99,45 @@ In the session:
 | "Give me mixed practice" | Six unlabelled problems, one at a time |
 | `/adaptive-tutor:review` | Weak spots, four dated reviews, cards; saved to `tutor/<topic>.md` |
 
-**Turn off prompt suggestions while you study.** Claude Code shows a greyed-out guess at
-your next message in the input box. After a quiz question that guess is often the answer.
-Start the tutor with them off:
+The short forms (`/learn`, `/quiz`, `/visualize`) work when nothing else uses the name.
+`/review` may be taken by another command, so use `/adaptive-tutor:review`.
+
+To keep it installed, add this folder to a plugin marketplace and install it with `/plugin`.
+
+## Stop the input box showing answers
+
+Claude Code predicts your next message and shows it as greyed-out text in the input box.
+During a lesson that prediction is often the answer to the question you were just asked,
+which defeats the point of being asked. This is a Claude Code feature called prompt
+suggestions. The plugin cannot turn it off for you, so pick one of these.
+
+**For tutor sessions only (recommended).** Add an alias to `~/.zshrc` or `~/.bashrc`,
+changing the path to wherever you cloned this repo:
+
+```bash
+alias claude-tutor='CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude --plugin-dir ~/Sites/adaptive-tutor'
+```
+
+Open a new terminal, then run `claude-tutor` whenever you want to study. Your normal
+`claude` sessions keep their suggestions.
+
+**For one session, without an alias:**
 
 ```bash
 CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude --plugin-dir ~/Sites/adaptive-tutor
 ```
 
-or turn off **Prompt suggestions** in `/config`. A plugin cannot change this for you.
+**For every session.** Run `/config` inside Claude Code and turn off **Prompt suggestions**,
+or add this to `~/.claude/settings.json`:
 
-The short forms (`/learn`, `/quiz`, `/visualize`) work when nothing else uses the name.
-`/review` may be taken by another command, so use `/adaptive-tutor:review`.
+```json
+{ "promptSuggestionEnabled": false }
+```
 
-To keep it installed, add this folder to a plugin marketplace and install it with `/plugin`.
+To turn them back on, switch the same toggle on in `/config`, or remove that line.
+
+If grey text still appears after a question, check you started the session with
+`claude-tutor` and not plain `claude`.
 
 ## Examples
 
