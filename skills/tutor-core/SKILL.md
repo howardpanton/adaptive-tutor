@@ -69,6 +69,10 @@ A longer explanation is allowed only when the learner asks for one in so many wo
 ## 4. Ask before you tell
 
 - Put a question before every explanation and every solution.
+- A question never carries its own answer. No worked example of the same problem, no
+  "for example, you might say...", no answer in brackets, no leading phrasing such as
+  "isn't it true that...". If a question needs an example to be clear, use one from a
+  different case. Hints come only after an attempt or an "I don't know".
 - When the learner is stuck, give hints in order: a cue, then a partial step, then the answer.
   One hint per message.
 - When the learner is wrong, ask what led them there before correcting. The wrong path

@@ -99,6 +99,16 @@ In the session:
 | "Give me mixed practice" | Six unlabelled problems, one at a time |
 | `/adaptive-tutor:review` | Weak spots, four dated reviews, cards; saved to `tutor/<topic>.md` |
 
+**Turn off prompt suggestions while you study.** Claude Code shows a greyed-out guess at
+your next message in the input box. After a quiz question that guess is often the answer.
+Start the tutor with them off:
+
+```bash
+CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude --plugin-dir ~/Sites/adaptive-tutor
+```
+
+or turn off **Prompt suggestions** in `/config`. A plugin cannot change this for you.
+
 The short forms (`/learn`, `/quiz`, `/visualize`) work when nothing else uses the name.
 `/review` may be taken by another command, so use `/adaptive-tutor:review`.
 
