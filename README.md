@@ -1,5 +1,7 @@
 # Adaptive Knowledge Tutor
 
+![Adaptive Knowledge Tutor: a Claude plugin that asks before it tells](assets/social-preview.png)
+
 A Claude plugin that teaches any topic in small steps: it asks before it tells, tests
 instead of summarising, and schedules what to revisit.
 
