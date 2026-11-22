@@ -48,6 +48,123 @@ The short forms (`/learn`, `/quiz`, `/visualize`) work when nothing else uses th
 
 To keep it installed, add this folder to a plugin marketplace and install it with `/plugin`.
 
+## Examples
+
+The exchanges below are illustrations of the intended behaviour, shortened. Your wording
+will differ.
+
+### Learn something from zero
+
+```
+You:   /adaptive-tutor:learn how mortgages work
+Tutor: 1. What do you already know about mortgages?
+       2. What do you want to be able to do, and by when?
+       3. How do you like to start: a picture, a talk-through, something to try, or notes?
+You:   Nothing really. I want to compare two offers next month. Something to try.
+Tutor: (learner record, then a 5-lesson syllabus) Does this match what you want?
+You:   Yes
+Tutor: Lesson 1: Interest is the price of borrowing.
+       Think first: you borrow £100 for a year at 5%. What do you owe at the end?
+```
+
+### Fill a gap in something you half know
+
+Say what you already know in the first answer and the syllabus skips it.
+
+```
+You:   /adaptive-tutor:learn TypeScript generics
+You:   I use Array<T> and Promise<T> daily but can't write my own constrained generic.
+       Goal: read library type definitions by Friday. Notes to read.
+Tutor: (a 4-lesson syllabus that starts at constraints, not at "what is a type parameter")
+```
+
+### Prepare for an interview or exam
+
+Give the date. The review schedule is compressed so the last review lands two days before it.
+
+```
+You:   /adaptive-tutor:learn system design basics for an interview on 4 December
+...
+You:   /adaptive-tutor:review 4 December
+```
+
+For interview practice, ask for a role-play:
+
+```
+You:   /adaptive-tutor:visualize load balancing hands-on
+Tutor: I'll play the interviewer. "Our checkout service falls over on Black Friday.
+       Walk me through what you'd look at first." Predict first: what do you think I am
+       listening for?
+```
+
+### Study from your own material
+
+Start Claude in the folder that holds your notes, a textbook chapter or a codebase.
+
+```
+You:   /adaptive-tutor:learn the auth flow in this repo, using src/auth/ as the source
+You:   /adaptive-tutor:quiz 5
+```
+
+Questions then come from your material instead of general knowledge.
+
+### Get unstuck on one concept
+
+```
+You:   I still don't get recursion
+Tutor: Explain recursion to a curious 12-year-old in 3 to 5 sentences. No technical
+       words unless you say what they mean.
+You:   It's when a function calls itself until it basically stops.
+Tutor: What works: a function calling itself is right.
+       Gap: "basically stops". What makes it stop? What would happen without that?
+```
+
+Or ask for a different way in:
+
+```
+You:   show me another way
+You:   /adaptive-tutor:visualize recursion verbal        (an analogy, with where it breaks)
+You:   /adaptive-tutor:visualize recursion notes         (Cornell notes; you write the summary)
+You:   /adaptive-tutor:visualize recursion all           (all four modes)
+```
+
+### Practise telling similar things apart
+
+After two or more lessons, ask for mixed practice. Problems come unlabelled and you say
+which idea applies before solving.
+
+```
+You:   give me mixed practice on the tenses we've covered
+Tutor: Problem 1 of 6: "Ayer ____ (llover) todo el día."
+       1. Which tense applies here, and what tells you?
+       2. Fill it in.
+```
+
+This suits anything where the hard part is choosing: verb tenses, statistical tests,
+integration techniques, design patterns, chess endgames.
+
+### Come back for a scheduled review
+
+Start Claude in the same folder as before, so it finds `tutor/<topic-slug>.md`.
+
+```
+You:   it's my Day 3 review of SQL joins
+Tutor: (reads the saved record, then asks the cards one at a time, weakest first)
+```
+
+### Things you can say without a command
+
+| Say | What happens |
+| --- | --- |
+| "teach me X" | Same as `/learn X` |
+| "test me" / "quiz me on lesson 2" | A retrieval question, then grading |
+| "I don't know" | One hint, not the answer |
+| "let me explain it back" | Feynman feedback on your explanation |
+| "draw it" / "give me an analogy" / "let me try it" | The concept in that mode |
+| "give me the long version" | A full explanation, this once |
+| "make me flashcards" | Cards in Anki-ready format |
+| "skip to lesson 4" | Moves on; the skipped lessons stay unticked |
+
 ## Notes
 
 - Progress is saved to `tutor/<topic-slug>.md` in whatever folder you start Claude in.
