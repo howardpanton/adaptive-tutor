@@ -3,6 +3,50 @@
 A Claude plugin that teaches any topic in small steps: it asks before it tells, tests
 instead of summarising, and schedules what to revisit.
 
+## Why
+
+Most self-study is re-reading, highlighting and watching. It feels productive because the
+material becomes familiar, but familiarity is not the same as being able to recall or use
+it. The methods that work better tend to feel harder while you are doing them, which is
+why people drift away from them when studying alone. A tutor's job is to keep you on them.
+
+**What adapting to the learner buys you**
+
+- **No time spent on what you already know.** The syllabus is built from the gap between
+  your baseline and your goal, not from chapter one.
+- **Effort goes where you are weakest.** Every answer updates a record of weak spots, and
+  quizzes, practice sets and flashcards all draw from it first.
+- **Mistakes are caught while they are small.** You answer before each explanation, so a
+  wrong idea shows up in minutes instead of surviving to the exam.
+- **The right level of difficulty.** Questions move from fill-in-the-blank to scenarios as
+  you get them right, and hints come one at a time when you are stuck.
+- **It carries on between sessions.** Progress is saved, so a review on Day 7 starts from
+  what you missed on Day 1.
+
+**What each method is based on**
+
+| Method | The finding | Where to read more |
+| --- | --- | --- |
+| Retrieval practice (quizzing) | Recalling something strengthens memory more than studying it again | Roediger & Karpicke (2006); rated high utility in Dunlosky et al. (2013) |
+| Spaced repetition | The same study time spread over days beats the same time in one sitting | Cepeda et al. (2006); also high utility in Dunlosky et al. (2013) |
+| Interleaving | Mixing problem types improves choosing the right method, most clearly shown in maths | Rohrer & Taylor (2007) |
+| Explaining it back | Explaining a step in your own words exposes and repairs gaps | Chi et al. (1994) on self-explanation |
+| Words plus pictures | People learn better from words and a relevant picture than from words alone | Paivio's dual coding; Mayer's multimedia principle |
+| One-to-one tutoring | Tutored learners outperform classroom learners | Bloom (1984) reported a very large effect; later reviews such as VanLehn (2011) found a smaller but still substantial one |
+
+**What this plugin does not claim**
+
+- **It does not match teaching to a "learning style".** Reviews have found little evidence
+  that doing so improves learning (Pashler et al., 2008). Your preferred format decides
+  where an explanation starts; the benefit comes from pairing it with a second one.
+- **The "Feynman technique" is a popular name, not a studied intervention.** The research
+  behind it is the work on self-explanation and learning by teaching.
+- **The plugin itself has not been evaluated.** The methods have evidence behind them; this
+  particular packaging of them has not been tested on learners.
+- **It can be wrong.** Check facts that matter against a source you trust.
+
+## What is in it
+
 ```
 adaptive-tutor/
 ├── .claude-plugin/
