@@ -32,7 +32,7 @@ why people drift away from them when studying alone. A tutor's job is to keep yo
 | Interleaving | Mixing problem types improves choosing the right method, most clearly shown in maths | Rohrer & Taylor (2007) |
 | Explaining it back | Explaining a step in your own words exposes and repairs gaps | Chi et al. (1994) on self-explanation |
 | Words plus pictures | People learn better from words and a relevant picture than from words alone | Paivio's dual coding; Mayer's multimedia principle |
-| One-to-one tutoring | Tutored learners outperform classroom learners | Bloom (1984) reported a very large effect; later reviews such as VanLehn (2011) found a smaller but still substantial one |
+| One-to-one tutoring | Tutored learners outperform classroom learners | Bloom (1984) reported a two standard deviation effect from a small set of studies; VanLehn (2011) reviewed more and found about 0.79 |
 
 **What this plugin does not claim**
 
@@ -44,6 +44,18 @@ why people drift away from them when studying alone. A tutor's job is to keep yo
 - **The plugin itself has not been evaluated.** The methods have evidence behind them; this
   particular packaging of them has not been tested on learners.
 - **It can be wrong.** Check facts that matter against a source you trust.
+
+**References**
+
+- Bloom, B. S. (1984). The 2 sigma problem. *Educational Researcher*.
+- Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. *Psychological Bulletin*, 132(3), 354–380. [doi:10.1037/0033-2909.132.3.354](https://doi.org/10.1037/0033-2909.132.3.354)
+- Chi, M. T. H., de Leeuw, N., Chiu, M.-H., & LaVancher, C. (1994). Eliciting self-explanations improves understanding. *Cognitive Science*, 18, 439–477.
+- Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest*. [doi:10.1177/1529100612453266](https://doi.org/10.1177/1529100612453266)
+- Mayer, R. E. The multimedia principle, in *The Cambridge Handbook of Multimedia Learning*. Builds on Paivio's dual-coding theory (Paivio, 1986).
+- Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. *Psychological Science in the Public Interest*. [doi:10.1111/j.1539-6053.2009.01038.x](https://doi.org/10.1111/j.1539-6053.2009.01038.x)
+- Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science*, 17(3), 249–255. [doi:10.1111/j.1467-9280.2006.01693.x](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+- Rohrer, D., & Taylor, K. (2007). The shuffling of mathematics problems improves learning. *Instructional Science*, 35, 481–498. [doi:10.1007/s11251-007-9015-8](https://doi.org/10.1007/s11251-007-9015-8)
+- VanLehn, K. (2011). The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring systems. *Educational Psychologist*, 46(4), 197–221.
 
 ## What is in it
 
