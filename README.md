@@ -64,7 +64,8 @@ why people drift away from them when studying alone. A tutor's job is to keep yo
 ```
 adaptive-tutor/
 ├── .claude-plugin/
-│   └── plugin.json
+│   ├── plugin.json
+│   └── marketplace.json                       # lets people install it with /plugin
 ├── commands/
 │   ├── learn.md
 │   ├── quiz.md
@@ -80,12 +81,32 @@ adaptive-tutor/
 └── README.md
 ```
 
-## Install and test (Claude Code)
+## Install (Claude Code)
+
+From your terminal:
 
 ```bash
-claude plugin validate ~/Sites/adaptive-tutor     # check the manifest and frontmatter
-claude --plugin-dir ~/Sites/adaptive-tutor        # load it for one session
+claude plugin marketplace add howardpanton/adaptive-tutor
+claude plugin install adaptive-tutor@howardpanton-plugins
 ```
+
+Or, inside a session on Claude Code 2.1.275 or later, in one step:
+
+```
+/plugin install adaptive-tutor --marketplace howardpanton/adaptive-tutor
+```
+
+Start a new session and the commands and skills are there. To remove it:
+`claude plugin uninstall adaptive-tutor@howardpanton-plugins`.
+
+**Try it without installing.** Clone the repo and load it for one session:
+
+```bash
+git clone https://github.com/howardpanton/adaptive-tutor.git
+claude --plugin-dir ./adaptive-tutor
+```
+
+## Check it works
 
 In the session:
 
@@ -104,8 +125,6 @@ In the session:
 The short forms (`/learn`, `/quiz`, `/visualize`) work when nothing else uses the name.
 `/review` may be taken by another command, so use `/adaptive-tutor:review`.
 
-To keep it installed, add this folder to a plugin marketplace and install it with `/plugin`.
-
 ## Stop the input box showing answers
 
 Claude Code predicts your next message and shows it as greyed-out text in the input box.
@@ -113,12 +132,14 @@ During a lesson that prediction is often the answer to the question you were jus
 which defeats the point of being asked. This is a Claude Code feature called prompt
 suggestions. The plugin cannot turn it off for you, so pick one of these.
 
-**For tutor sessions only (recommended).** Add an alias to `~/.zshrc` or `~/.bashrc`,
-changing the path to wherever you cloned this repo:
+**For tutor sessions only (recommended).** Add an alias to `~/.zshrc` or `~/.bashrc`:
 
 ```bash
-alias claude-tutor='CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude --plugin-dir ~/Sites/adaptive-tutor'
+alias claude-tutor='CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude'
 ```
+
+If you are loading the plugin from a clone instead of installing it, add
+`--plugin-dir /path/to/adaptive-tutor` to the end of the alias.
 
 Open a new terminal, then run `claude-tutor` whenever you want to study. Your normal
 `claude` sessions keep their suggestions.
@@ -126,7 +147,7 @@ Open a new terminal, then run `claude-tutor` whenever you want to study. Your no
 **For one session, without an alias:**
 
 ```bash
-CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude --plugin-dir ~/Sites/adaptive-tutor
+CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude
 ```
 
 **For every session.** Run `/config` inside Claude Code and turn off **Prompt suggestions**,
