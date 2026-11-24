@@ -65,6 +65,7 @@ why people drift away from them when studying alone. A tutor's job is to keep yo
 adaptive-tutor/
 ├── .claude-plugin/
 │   ├── plugin.json
+│   ├── icon.png
 │   └── marketplace.json                       # lets people install it with /plugin
 ├── commands/
 │   ├── learn.md
