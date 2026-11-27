@@ -65,7 +65,6 @@ why people drift away from them when studying alone. A tutor's job is to keep yo
 adaptive-tutor/
 ├── .claude-plugin/
 │   ├── plugin.json
-│   ├── icon.png
 │   └── marketplace.json                       # lets people install it with /plugin
 ├── commands/
 │   ├── learn.md
@@ -100,12 +99,8 @@ Or, inside a session on Claude Code 2.1.275 or later, in one step:
 Start a new session and the commands and skills are there. To remove it:
 `claude plugin uninstall adaptive-tutor@howardpanton-plugins`.
 
-**Try it without installing.** Clone the repo and load it for one session:
-
-```bash
-git clone https://github.com/howardpanton/adaptive-tutor.git
-claude --plugin-dir ./adaptive-tutor
-```
+**Try it without installing.** Clone this repository, then start Claude Code with the
+`--plugin-dir` option pointing at your clone. That loads the plugin for one session only.
 
 ## Check it works
 
