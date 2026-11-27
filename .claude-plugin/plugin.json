@@ -4,6 +4,10 @@
   "description": "Adaptive Knowledge Tutor. Teaches any topic in micro-lessons using retrieval practice, the Feynman technique, spaced repetition, interleaving and explanations in more than one mode.",
   "author": { "name": "Howard Panton", "url": "https://github.com/howardpanton" },
   "homepage": "https://github.com/howardpanton/adaptive-tutor",
+  "documentationUrl": "https://github.com/howardpanton/adaptive-tutor#readme",
+  "supportUrl": "https://github.com/howardpanton/adaptive-tutor/issues",
+  "privacyPolicyUrl": "https://github.com/howardpanton/adaptive-tutor/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/howardpanton/adaptive-tutor/blob/main/TERMS.md",
   "repository": "https://github.com/howardpanton/adaptive-tutor",
   "license": "MIT",
   "keywords": ["learning", "tutor", "study", "flashcards", "spaced-repetition"]
