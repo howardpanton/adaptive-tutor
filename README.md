@@ -1,6 +1,6 @@
 # Adaptive Knowledge Tutor
 
-A Claude plugin that teaches any topic in small steps: it asks before it tells, tests
+A tutor for Claude that teaches any topic in small steps: it asks before it tells, tests
 instead of summarising, and schedules what to revisit.
 
 ## Why
@@ -75,11 +75,6 @@ adaptive-tutor/
 │   └── multi-sensory-translator/SKILL.md
 └── README.md
 ```
-
-## Get it
-
-Add Adaptive Tutor from the plugin directory in Claude, then start a new session. The
-commands and skills are there.
 
 ## Check it works
 
