@@ -27,17 +27,17 @@ the idea, and words plus a picture are remembered better than either alone.
 
 A diagram or a spatial picture. 9 boxes or fewer, each labelled in plain words.
 
-- In a terminal, draw ASCII:
+- Where only plain text shows, draw ASCII:
 
   ```
-  [Request] --> [Cache?] --hit--> [Return]
+  [Request] --> [Cache?] -- hit --> [Return]
                     |
                    miss
                     v
                 [Database] --> [Store in cache] --> [Return]
   ```
 
-- Where Mermaid renders (claude.ai, a Markdown preview), or when asked for it, use Mermaid:
+- Where Mermaid renders (the Claude app, a Markdown preview), or when asked for it, use Mermaid:
 
   ````
   ```mermaid

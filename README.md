@@ -61,9 +61,6 @@ why people drift away from them when studying alone. A tutor's job is to keep yo
 
 ```
 adaptive-tutor/
-├── .claude-plugin/
-│   ├── plugin.json
-│   └── marketplace.json                       # lets people install it with /plugin
 ├── commands/
 │   ├── learn.md
 │   ├── quiz.md
@@ -79,26 +76,10 @@ adaptive-tutor/
 └── README.md
 ```
 
-## Install (Claude Code)
+## Get it
 
-From your terminal:
-
-```bash
-claude plugin marketplace add howardpanton/adaptive-tutor
-claude plugin install adaptive-tutor@howardpanton-plugins
-```
-
-Or, inside a session on Claude Code 2.1.275 or later, in one step:
-
-```
-/plugin install adaptive-tutor --marketplace howardpanton/adaptive-tutor
-```
-
-Start a new session and the commands and skills are there. To remove it:
-`claude plugin uninstall adaptive-tutor@howardpanton-plugins`.
-
-**Try it without installing.** Clone this repository, then start Claude Code with the
-`--plugin-dir` option pointing at your clone. That loads the plugin for one session only.
+Add Adaptive Tutor from the plugin directory in Claude, then start a new session. The
+commands and skills are there.
 
 ## Check it works
 
@@ -124,37 +105,10 @@ The short forms (`/learn`, `/quiz`, `/visualize`) work when nothing else uses th
 Claude Code predicts your next message and shows it as greyed-out text in the input box.
 During a lesson that prediction is often the answer to the question you were just asked,
 which defeats the point of being asked. This is a Claude Code feature called prompt
-suggestions. The plugin cannot turn it off for you, so pick one of these.
+suggestions, and the plugin cannot turn it off for you.
 
-**For tutor sessions only (recommended).** Add an alias to `~/.zshrc` or `~/.bashrc`:
-
-```bash
-alias claude-tutor='CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude'
-```
-
-If you are loading the plugin from a clone instead of installing it, add
-`--plugin-dir /path/to/adaptive-tutor` to the end of the alias.
-
-Open a new terminal, then run `claude-tutor` whenever you want to study. Your normal
-`claude` sessions keep their suggestions.
-
-**For one session, without an alias:**
-
-```bash
-CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false claude
-```
-
-**For every session.** Run `/config` inside Claude Code and turn off **Prompt suggestions**,
-or add this to `~/.claude/settings.json`:
-
-```json
-{ "promptSuggestionEnabled": false }
-```
-
-To turn them back on, switch the same toggle on in `/config`, or remove that line.
-
-If grey text still appears after a question, check you started the session with
-`claude-tutor` and not plain `claude`.
+Open the options menu in Claude Code and turn off **Prompt suggestions** before you study.
+Switch it back on in the same place when you want the suggestions again.
 
 ## Examples
 
