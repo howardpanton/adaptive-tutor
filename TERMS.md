@@ -2,7 +2,7 @@
 
 Last updated: 27 November 2026
 
-By installing or using Adaptive Knowledge Tutor you agree to these terms.
+By using Adaptive Knowledge Tutor you agree to these terms.
 
 ## Licence
 
@@ -31,4 +31,4 @@ and is not made or endorsed by Anthropic.
 ## Changes and contact
 
 Changes to these terms are made in this repository, where the history of the file is
-public. Questions: open an issue at https://github.com/howardpanton/adaptive-tutor/issues.
+public. Questions: open an issue on the plugin's GitHub repository.

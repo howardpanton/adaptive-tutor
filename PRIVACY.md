@@ -3,7 +3,8 @@
 Last updated: 27 November 2026
 
 Adaptive Knowledge Tutor is a set of text instructions (skills and slash commands) that
-Claude follows. It contains no program code, no hooks and no servers.
+Claude follows. It contains no program code and no servers, and nothing in it runs in
+the background.
 
 ## What the plugin collects
 
@@ -30,4 +31,4 @@ that works and its author has no access to your conversations.
 ## Changes and contact
 
 Changes to this policy are made in this repository, where the history of the file is
-public. Questions: open an issue at https://github.com/howardpanton/adaptive-tutor/issues.
+public. Questions: open an issue on the plugin's GitHub repository.
