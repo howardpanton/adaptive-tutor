@@ -1,0 +1,12 @@
+{
+  "name": "howardpanton-plugins",
+  "description": "Claude plugins by Howard Panton",
+  "owner": { "name": "Howard Panton" },
+  "plugins": [
+    {
+      "name": "adaptive-tutor",
+      "source": "./",
+      "description": "Adaptive Knowledge Tutor. Teaches any topic in micro-lessons using retrieval practice, the Feynman technique, spaced repetition and interleaving."
+    }
+  ]
+}
